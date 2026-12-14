@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 510" width="820" height="510" role="img" aria-labelledby="title">
+<title id="title">PyBox 0.4.0 median execution time in warm sessions</title>
+<rect width="820" height="510" rx="18" fill="#101c30"/>
+<g font-family="Verdana, sans-serif" fill="#f1f6ff">
+<text x="34" y="43" font-size="18" font-weight="bold" fill="#54e2cc">PyBox 0.4.0</text>
+<text x="34" y="83" font-size="29" font-weight="bold">Warm session latency</text>
+<text x="785" y="82" text-anchor="end" font-size="16" fill="#b8c9e3">Median per call (ms)</text>
+<g transform="translate(34 123)" font-size="17">
+<text y="6">Math</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="166.27" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.128</text></g>
+<g transform="translate(34 157)" font-size="17">
+<text y="6">Functions</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="182.26" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.140</text></g>
+<g transform="translate(34 191)" font-size="17">
+<text y="6">Dates</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="183.04" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.141</text></g>
+<g transform="translate(34 225)" font-size="17">
+<text y="6">Regex</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="184.79" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.142</text></g>
+<g transform="translate(34 259)" font-size="17">
+<text y="6">Exceptions</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="188.69" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.145</text></g>
+<g transform="translate(34 293)" font-size="17">
+<text y="6">Text</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="207.41" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.160</text></g>
+<g transform="translate(34 327)" font-size="17">
+<text y="6">JSON</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="256.03" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.197</text></g>
+<g transform="translate(34 361)" font-size="17">
+<text y="6">Classes</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="295.04" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.227</text></g>
+<g transform="translate(34 395)" font-size="17">
+<text y="6">Sorting</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="315.31" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.243</text></g>
+<g transform="translate(34 429)" font-size="17">
+<text y="6">Records</text>
+<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
+<rect x="132" y="-7" width="439.92" height="14" rx="7" fill="#54e2cc"/>
+<text x="751" y="6" text-anchor="end">0.338</text></g>
+<text x="34" y="483" font-size="15" fill="#b8c9e3">60 calls per workload after 3 warmups  /  Windows 11  /  Python 3.13.4</text>
+</g></svg>

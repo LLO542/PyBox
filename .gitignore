@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.log
+target/
+*.egg-info/
+build/
+dist/
+
+guest/guest.map
+node_modules/
+pybox/_local/

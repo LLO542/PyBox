@@ -1,0 +1,15 @@
+[package]
+name = "guest"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rustpython = { version = "0.6", default-features = false, features = ["stdlib", "freeze-stdlib", "stdio"] }
+rustpython-vm = { version = "0.6", default-features = false, features = ["compiler"] }
+[lib]
+crate-type=["cdylib"]
+[profile.release]
+opt-level=1
+strip=true
+
+

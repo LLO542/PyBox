@@ -1,0 +1,60 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "wasmtime": "51.0.0",
+    "pydantic-monty": "1.7.0"
+  },
+  "guest_sha256": "8516f9751c9d567319cb8ac3f7383f910470f67abd07c24c6132ef49cab43579",
+  "results": {
+    "Fresh session": {
+      "Pybox": {
+        "n": 30,
+        "median_ms": 31.30725,
+        "p95_ms": 34.7459
+      },
+      "Monty": {
+        "n": 30,
+        "median_ms": 0.99415,
+        "p95_ms": 1.3759
+      }
+    },
+    "Warm arithmetic": {
+      "Pybox": {
+        "n": 200,
+        "median_ms": 0.2341,
+        "p95_ms": 0.4777
+      },
+      "Monty": {
+        "n": 200,
+        "median_ms": 0.32789999999999997,
+        "p95_ms": 0.5398
+      }
+    },
+    "List comprehension": {
+      "Pybox": {
+        "n": 100,
+        "median_ms": 0.40195000000000003,
+        "p95_ms": 0.7476
+      },
+      "Monty": {
+        "n": 100,
+        "median_ms": 0.37295,
+        "p95_ms": 0.5942
+      }
+    },
+    "Loop, 1,000 steps": {
+      "Pybox": {
+        "n": 100,
+        "median_ms": 1.1396,
+        "p95_ms": 1.4164
+      },
+      "Monty": {
+        "n": 100,
+        "median_ms": 0.4331,
+        "p95_ms": 0.6892
+      }
+    }
+  }
+}

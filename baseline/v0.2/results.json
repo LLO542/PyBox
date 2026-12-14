@@ -1,0 +1,103 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "wasmtime": "51.0.0",
+    "pydantic-monty": "1.7.0"
+  },
+  "guest_sha256": "4d240e59df1a57b6b2fdef552f67a4f213ee393289e3004fbcdb9eec95d7e31a",
+  "numeric_sha256": "7cddca3eeac50572b6e1a5559a3ed1522b03a949b01acb3d3f1cc6aa7e82a3be",
+  "pybox_version": "0.2.0",
+  "sandbox_init_ms": [
+    219.2719,
+    213.5614,
+    215.2191
+  ],
+  "results": {
+    "Fresh session": {
+      "Pybox": {
+        "n": 90,
+        "median_ms": 0.1173,
+        "p95_ms": 0.2281
+      },
+      "Monty": {
+        "n": 90,
+        "median_ms": 0.3678,
+        "p95_ms": 0.5028
+      }
+    },
+    "Warm arithmetic": {
+      "Pybox": {
+        "n": 600,
+        "median_ms": 0.0711,
+        "p95_ms": 0.0982
+      },
+      "Monty": {
+        "n": 600,
+        "median_ms": 0.28615,
+        "p95_ms": 0.4022
+      }
+    },
+    "List comprehension": {
+      "Pybox": {
+        "n": 300,
+        "median_ms": 0.0789,
+        "p95_ms": 0.1225
+      },
+      "Monty": {
+        "n": 300,
+        "median_ms": 0.3066,
+        "p95_ms": 0.4298
+      }
+    },
+    "Loop, 1,000 steps": {
+      "Pybox": {
+        "n": 300,
+        "median_ms": 0.13165,
+        "p95_ms": 0.1691
+      },
+      "Monty": {
+        "n": 300,
+        "median_ms": 0.3542,
+        "p95_ms": 0.4773
+      }
+    },
+    "Fresh string": {
+      "Pybox": {
+        "n": 90,
+        "median_ms": 27.42785,
+        "p95_ms": 29.4117
+      },
+      "Monty": {
+        "n": 90,
+        "median_ms": 0.9134500000000001,
+        "p95_ms": 1.2138
+      }
+    },
+    "Warm string": {
+      "Pybox": {
+        "n": 300,
+        "median_ms": 0.14975,
+        "p95_ms": 0.2943
+      },
+      "Monty": {
+        "n": 300,
+        "median_ms": 0.33085,
+        "p95_ms": 0.5071
+      }
+    },
+    "Loop after string": {
+      "Pybox": {
+        "n": 300,
+        "median_ms": 0.9159999999999999,
+        "p95_ms": 1.0865
+      },
+      "Monty": {
+        "n": 300,
+        "median_ms": 0.37535,
+        "p95_ms": 0.5742
+      }
+    }
+  }
+}

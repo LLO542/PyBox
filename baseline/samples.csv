@@ -1,0 +1,861 @@
+case,runtime,iteration,ns
+Fresh session,Monty,0,695500
+Fresh session,Pybox,0,34160700
+Fresh session,Pybox,1,34745900
+Fresh session,Monty,1,1376400
+Fresh session,Monty,2,1082800
+Fresh session,Pybox,2,31966800
+Fresh session,Pybox,3,30134900
+Fresh session,Monty,3,1023200
+Fresh session,Monty,4,572400
+Fresh session,Pybox,4,30048600
+Fresh session,Pybox,5,34849100
+Fresh session,Monty,5,1370200
+Fresh session,Monty,6,939900
+Fresh session,Pybox,6,30872800
+Fresh session,Pybox,7,31138600
+Fresh session,Monty,7,1213100
+Fresh session,Monty,8,923500
+Fresh session,Pybox,8,31968100
+Fresh session,Pybox,9,33398200
+Fresh session,Monty,9,1186400
+Fresh session,Monty,10,747800
+Fresh session,Pybox,10,31475900
+Fresh session,Pybox,11,32135900
+Fresh session,Monty,11,1112100
+Fresh session,Monty,12,680400
+Fresh session,Pybox,12,32453600
+Fresh session,Pybox,13,32399600
+Fresh session,Monty,13,1054700
+Fresh session,Monty,14,727000
+Fresh session,Pybox,14,31632500
+Fresh session,Pybox,15,31760300
+Fresh session,Monty,15,985400
+Fresh session,Monty,16,543000
+Fresh session,Pybox,16,31501700
+Fresh session,Pybox,17,31125800
+Fresh session,Monty,17,1002900
+Fresh session,Monty,18,510900
+Fresh session,Pybox,18,31499900
+Fresh session,Pybox,19,29232500
+Fresh session,Monty,19,1046300
+Fresh session,Monty,20,539700
+Fresh session,Pybox,20,30168800
+Fresh session,Pybox,21,29489400
+Fresh session,Monty,21,1142000
+Fresh session,Monty,22,1375900
+Fresh session,Pybox,22,29408100
+Fresh session,Pybox,23,31478600
+Fresh session,Monty,23,1083700
+Fresh session,Monty,24,637600
+Fresh session,Pybox,24,30387600
+Fresh session,Pybox,25,29752200
+Fresh session,Monty,25,1057200
+Fresh session,Monty,26,540800
+Fresh session,Pybox,26,29506500
+Fresh session,Pybox,27,28664900
+Fresh session,Monty,27,980400
+Fresh session,Monty,28,500500
+Fresh session,Pybox,28,27733600
+Fresh session,Pybox,29,30055500
+Fresh session,Monty,29,1213900
+Warm arithmetic,Monty,0,494200
+Warm arithmetic,Pybox,0,469700
+Warm arithmetic,Pybox,1,263900
+Warm arithmetic,Monty,1,396000
+Warm arithmetic,Monty,2,420500
+Warm arithmetic,Pybox,2,403800
+Warm arithmetic,Pybox,3,258400
+Warm arithmetic,Monty,3,398900
+Warm arithmetic,Monty,4,393100
+Warm arithmetic,Pybox,4,243500
+Warm arithmetic,Pybox,5,388900
+Warm arithmetic,Monty,5,423200
+Warm arithmetic,Monty,6,380100
+Warm arithmetic,Pybox,6,333100
+Warm arithmetic,Pybox,7,263900
+Warm arithmetic,Monty,7,315500
+Warm arithmetic,Monty,8,368600
+Warm arithmetic,Pybox,8,299500
+Warm arithmetic,Pybox,9,219600
+Warm arithmetic,Monty,9,314900
+Warm arithmetic,Monty,10,379400
+Warm arithmetic,Pybox,10,277500
+Warm arithmetic,Pybox,11,501600
+Warm arithmetic,Monty,11,734700
+Warm arithmetic,Monty,12,432500
+Warm arithmetic,Pybox,12,242200
+Warm arithmetic,Pybox,13,206400
+Warm arithmetic,Monty,13,383600
+Warm arithmetic,Monty,14,501800
+Warm arithmetic,Pybox,14,211400
+Warm arithmetic,Pybox,15,196100
+Warm arithmetic,Monty,15,353600
+Warm arithmetic,Monty,16,304600
+Warm arithmetic,Pybox,16,205500
+Warm arithmetic,Pybox,17,197500
+Warm arithmetic,Monty,17,412700
+Warm arithmetic,Monty,18,339400
+Warm arithmetic,Pybox,18,640000
+Warm arithmetic,Pybox,19,461400
+Warm arithmetic,Monty,19,601600
+Warm arithmetic,Monty,20,426000
+Warm arithmetic,Pybox,20,434200
+Warm arithmetic,Pybox,21,529900
+Warm arithmetic,Monty,21,367900
+Warm arithmetic,Monty,22,364900
+Warm arithmetic,Pybox,22,284100
+Warm arithmetic,Pybox,23,320700
+Warm arithmetic,Monty,23,360500
+Warm arithmetic,Monty,24,272900
+Warm arithmetic,Pybox,24,256400
+Warm arithmetic,Pybox,25,198200
+Warm arithmetic,Monty,25,369200
+Warm arithmetic,Monty,26,420900
+Warm arithmetic,Pybox,26,287200
+Warm arithmetic,Pybox,27,241200
+Warm arithmetic,Monty,27,307700
+Warm arithmetic,Monty,28,363300
+Warm arithmetic,Pybox,28,288900
+Warm arithmetic,Pybox,29,191200
+Warm arithmetic,Monty,29,298300
+Warm arithmetic,Monty,30,283400
+Warm arithmetic,Pybox,30,215300
+Warm arithmetic,Pybox,31,252200
+Warm arithmetic,Monty,31,277300
+Warm arithmetic,Monty,32,286700
+Warm arithmetic,Pybox,32,211600
+Warm arithmetic,Pybox,33,216800
+Warm arithmetic,Monty,33,349400
+Warm arithmetic,Monty,34,353800
+Warm arithmetic,Pybox,34,251200
+Warm arithmetic,Pybox,35,386700
+Warm arithmetic,Monty,35,324300
+Warm arithmetic,Monty,36,421800
+Warm arithmetic,Pybox,36,280300
+Warm arithmetic,Pybox,37,179400
+Warm arithmetic,Monty,37,356500
+Warm arithmetic,Monty,38,297500
+Warm arithmetic,Pybox,38,201000
+Warm arithmetic,Pybox,39,178000
+Warm arithmetic,Monty,39,315500
+Warm arithmetic,Monty,40,295800
+Warm arithmetic,Pybox,40,195800
+Warm arithmetic,Pybox,41,176100
+Warm arithmetic,Monty,41,321700
+Warm arithmetic,Monty,42,298600
+Warm arithmetic,Pybox,42,197400
+Warm arithmetic,Pybox,43,179800
+Warm arithmetic,Monty,43,310800
+Warm arithmetic,Monty,44,475100
+Warm arithmetic,Pybox,44,554400
+Warm arithmetic,Pybox,45,253700
+Warm arithmetic,Monty,45,622300
+Warm arithmetic,Monty,46,344100
+Warm arithmetic,Pybox,46,477700
+Warm arithmetic,Pybox,47,184200
+Warm arithmetic,Monty,47,307900
+Warm arithmetic,Monty,48,411700
+Warm arithmetic,Pybox,48,430100
+Warm arithmetic,Pybox,49,211500
+Warm arithmetic,Monty,49,383100
+Warm arithmetic,Monty,50,370300
+Warm arithmetic,Pybox,50,249500
+Warm arithmetic,Pybox,51,251200
+Warm arithmetic,Monty,51,406300
+Warm arithmetic,Monty,52,332600
+Warm arithmetic,Pybox,52,239200
+Warm arithmetic,Pybox,53,231100
+Warm arithmetic,Monty,53,315000
+Warm arithmetic,Monty,54,295800
+Warm arithmetic,Pybox,54,212100
+Warm arithmetic,Pybox,55,212400
+Warm arithmetic,Monty,55,281200
+Warm arithmetic,Monty,56,285000
+Warm arithmetic,Pybox,56,200300
+Warm arithmetic,Pybox,57,250100
+Warm arithmetic,Monty,57,259600
+Warm arithmetic,Monty,58,278900
+Warm arithmetic,Pybox,58,219200
+Warm arithmetic,Pybox,59,199900
+Warm arithmetic,Monty,59,296700
+Warm arithmetic,Monty,60,270100
+Warm arithmetic,Pybox,60,214500
+Warm arithmetic,Pybox,61,190400
+Warm arithmetic,Monty,61,256600
+Warm arithmetic,Monty,62,356100
+Warm arithmetic,Pybox,62,184400
+Warm arithmetic,Pybox,63,202100
+Warm arithmetic,Monty,63,264000
+Warm arithmetic,Monty,64,347400
+Warm arithmetic,Pybox,64,281600
+Warm arithmetic,Pybox,65,579100
+Warm arithmetic,Monty,65,588200
+Warm arithmetic,Monty,66,355500
+Warm arithmetic,Pybox,66,387000
+Warm arithmetic,Pybox,67,207800
+Warm arithmetic,Monty,67,324100
+Warm arithmetic,Monty,68,384000
+Warm arithmetic,Pybox,68,298900
+Warm arithmetic,Pybox,69,334700
+Warm arithmetic,Monty,69,453300
+Warm arithmetic,Monty,70,321700
+Warm arithmetic,Pybox,70,267400
+Warm arithmetic,Pybox,71,210400
+Warm arithmetic,Monty,71,304700
+Warm arithmetic,Monty,72,311400
+Warm arithmetic,Pybox,72,364300
+Warm arithmetic,Pybox,73,283900
+Warm arithmetic,Monty,73,353100
+Warm arithmetic,Monty,74,283000
+Warm arithmetic,Pybox,74,217200
+Warm arithmetic,Pybox,75,419900
+Warm arithmetic,Monty,75,281400
+Warm arithmetic,Monty,76,313700
+Warm arithmetic,Pybox,76,299300
+Warm arithmetic,Pybox,77,210900
+Warm arithmetic,Monty,77,274200
+Warm arithmetic,Monty,78,289200
+Warm arithmetic,Pybox,78,224900
+Warm arithmetic,Pybox,79,200600
+Warm arithmetic,Monty,79,335000
+Warm arithmetic,Monty,80,270500
+Warm arithmetic,Pybox,80,229600
+Warm arithmetic,Pybox,81,228000
+Warm arithmetic,Monty,81,285700
+Warm arithmetic,Monty,82,282100
+Warm arithmetic,Pybox,82,206900
+Warm arithmetic,Pybox,83,245400
+Warm arithmetic,Monty,83,359000
+Warm arithmetic,Monty,84,330500
+Warm arithmetic,Pybox,84,228200
+Warm arithmetic,Pybox,85,198100
+Warm arithmetic,Monty,85,354900
+Warm arithmetic,Monty,86,362800
+Warm arithmetic,Pybox,86,242800
+Warm arithmetic,Pybox,87,271500
+Warm arithmetic,Monty,87,292600
+Warm arithmetic,Monty,88,313100
+Warm arithmetic,Pybox,88,234400
+Warm arithmetic,Pybox,89,194700
+Warm arithmetic,Monty,89,283100
+Warm arithmetic,Monty,90,266500
+Warm arithmetic,Pybox,90,234100
+Warm arithmetic,Pybox,91,345400
+Warm arithmetic,Monty,91,272500
+Warm arithmetic,Monty,92,245300
+Warm arithmetic,Pybox,92,244700
+Warm arithmetic,Pybox,93,174800
+Warm arithmetic,Monty,93,264800
+Warm arithmetic,Monty,94,245900
+Warm arithmetic,Pybox,94,480400
+Warm arithmetic,Pybox,95,200000
+Warm arithmetic,Monty,95,334600
+Warm arithmetic,Monty,96,417000
+Warm arithmetic,Pybox,96,198200
+Warm arithmetic,Pybox,97,176600
+Warm arithmetic,Monty,97,539800
+Warm arithmetic,Monty,98,367600
+Warm arithmetic,Pybox,98,276200
+Warm arithmetic,Pybox,99,195300
+Warm arithmetic,Monty,99,296200
+Warm arithmetic,Monty,100,284000
+Warm arithmetic,Pybox,100,200700
+Warm arithmetic,Pybox,101,169500
+Warm arithmetic,Monty,101,453700
+Warm arithmetic,Monty,102,495800
+Warm arithmetic,Pybox,102,307200
+Warm arithmetic,Pybox,103,175200
+Warm arithmetic,Monty,103,419100
+Warm arithmetic,Monty,104,459700
+Warm arithmetic,Pybox,104,377600
+Warm arithmetic,Pybox,105,390100
+Warm arithmetic,Monty,105,352100
+Warm arithmetic,Monty,106,318400
+Warm arithmetic,Pybox,106,220000
+Warm arithmetic,Pybox,107,183700
+Warm arithmetic,Monty,107,286800
+Warm arithmetic,Monty,108,342200
+Warm arithmetic,Pybox,108,297800
+Warm arithmetic,Pybox,109,209900
+Warm arithmetic,Monty,109,295800
+Warm arithmetic,Monty,110,295900
+Warm arithmetic,Pybox,110,184900
+Warm arithmetic,Pybox,111,172600
+Warm arithmetic,Monty,111,277600
+Warm arithmetic,Monty,112,308700
+Warm arithmetic,Pybox,112,237100
+Warm arithmetic,Pybox,113,196700
+Warm arithmetic,Monty,113,279500
+Warm arithmetic,Monty,114,274400
+Warm arithmetic,Pybox,114,203000
+Warm arithmetic,Pybox,115,185500
+Warm arithmetic,Monty,115,261700
+Warm arithmetic,Monty,116,257800
+Warm arithmetic,Pybox,116,183700
+Warm arithmetic,Pybox,117,161300
+Warm arithmetic,Monty,117,266600
+Warm arithmetic,Monty,118,246900
+Warm arithmetic,Pybox,118,251100
+Warm arithmetic,Pybox,119,222800
+Warm arithmetic,Monty,119,289400
+Warm arithmetic,Monty,120,356500
+Warm arithmetic,Pybox,120,230400
+Warm arithmetic,Pybox,121,483500
+Warm arithmetic,Monty,121,353400
+Warm arithmetic,Monty,122,541400
+Warm arithmetic,Pybox,122,389200
+Warm arithmetic,Pybox,123,270700
+Warm arithmetic,Monty,123,615500
+Warm arithmetic,Monty,124,414200
+Warm arithmetic,Pybox,124,228700
+Warm arithmetic,Pybox,125,237400
+Warm arithmetic,Monty,125,446700
+Warm arithmetic,Monty,126,317600
+Warm arithmetic,Pybox,126,290200
+Warm arithmetic,Pybox,127,338000
+Warm arithmetic,Monty,127,489200
+Warm arithmetic,Monty,128,412400
+Warm arithmetic,Pybox,128,379800
+Warm arithmetic,Pybox,129,556300
+Warm arithmetic,Monty,129,457800
+Warm arithmetic,Monty,130,493300
+Warm arithmetic,Pybox,130,397200
+Warm arithmetic,Pybox,131,417200
+Warm arithmetic,Monty,131,521800
+Warm arithmetic,Monty,132,404200
+Warm arithmetic,Pybox,132,466700
+Warm arithmetic,Pybox,133,241600
+Warm arithmetic,Monty,133,330700
+Warm arithmetic,Monty,134,549800
+Warm arithmetic,Pybox,134,596000
+Warm arithmetic,Pybox,135,298100
+Warm arithmetic,Monty,135,619500
+Warm arithmetic,Monty,136,452100
+Warm arithmetic,Pybox,136,291500
+Warm arithmetic,Pybox,137,306300
+Warm arithmetic,Monty,137,357200
+Warm arithmetic,Monty,138,511600
+Warm arithmetic,Pybox,138,267100
+Warm arithmetic,Pybox,139,328200
+Warm arithmetic,Monty,139,411400
+Warm arithmetic,Monty,140,298600
+Warm arithmetic,Pybox,140,378700
+Warm arithmetic,Pybox,141,504500
+Warm arithmetic,Monty,141,370000
+Warm arithmetic,Monty,142,327300
+Warm arithmetic,Pybox,142,301300
+Warm arithmetic,Pybox,143,229300
+Warm arithmetic,Monty,143,288100
+Warm arithmetic,Monty,144,352300
+Warm arithmetic,Pybox,144,364300
+Warm arithmetic,Pybox,145,202600
+Warm arithmetic,Monty,145,601900
+Warm arithmetic,Monty,146,363100
+Warm arithmetic,Pybox,146,250500
+Warm arithmetic,Pybox,147,191200
+Warm arithmetic,Monty,147,360400
+Warm arithmetic,Monty,148,299200
+Warm arithmetic,Pybox,148,213400
+Warm arithmetic,Pybox,149,183200
+Warm arithmetic,Monty,149,432300
+Warm arithmetic,Monty,150,327000
+Warm arithmetic,Pybox,150,312000
+Warm arithmetic,Pybox,151,342600
+Warm arithmetic,Monty,151,457500
+Warm arithmetic,Monty,152,340200
+Warm arithmetic,Pybox,152,417800
+Warm arithmetic,Pybox,153,277300
+Warm arithmetic,Monty,153,295800
+Warm arithmetic,Monty,154,372000
+Warm arithmetic,Pybox,154,302400
+Warm arithmetic,Pybox,155,207800
+Warm arithmetic,Monty,155,320800
+Warm arithmetic,Monty,156,350500
+Warm arithmetic,Pybox,156,215100
+Warm arithmetic,Pybox,157,290400
+Warm arithmetic,Monty,157,306700
+Warm arithmetic,Monty,158,328500
+Warm arithmetic,Pybox,158,231700
+Warm arithmetic,Pybox,159,237400
+Warm arithmetic,Monty,159,290900
+Warm arithmetic,Monty,160,278800
+Warm arithmetic,Pybox,160,224600
+Warm arithmetic,Pybox,161,218500
+Warm arithmetic,Monty,161,305300
+Warm arithmetic,Monty,162,285200
+Warm arithmetic,Pybox,162,222400
+Warm arithmetic,Pybox,163,266000
+Warm arithmetic,Monty,163,274800
+Warm arithmetic,Monty,164,301800
+Warm arithmetic,Pybox,164,211400
+Warm arithmetic,Pybox,165,176400
+Warm arithmetic,Monty,165,252900
+Warm arithmetic,Monty,166,245800
+Warm arithmetic,Pybox,166,243700
+Warm arithmetic,Pybox,167,187200
+Warm arithmetic,Monty,167,252400
+Warm arithmetic,Monty,168,279600
+Warm arithmetic,Pybox,168,179300
+Warm arithmetic,Pybox,169,196400
+Warm arithmetic,Monty,169,585000
+Warm arithmetic,Monty,170,336500
+Warm arithmetic,Pybox,170,252800
+Warm arithmetic,Pybox,171,465100
+Warm arithmetic,Monty,171,520300
+Warm arithmetic,Monty,172,306200
+Warm arithmetic,Pybox,172,253400
+Warm arithmetic,Pybox,173,194800
+Warm arithmetic,Monty,173,319800
+Warm arithmetic,Monty,174,295700
+Warm arithmetic,Pybox,174,216400
+Warm arithmetic,Pybox,175,185300
+Warm arithmetic,Monty,175,311700
+Warm arithmetic,Monty,176,321400
+Warm arithmetic,Pybox,176,242100
+Warm arithmetic,Pybox,177,219900
+Warm arithmetic,Monty,177,360800
+Warm arithmetic,Monty,178,326900
+Warm arithmetic,Pybox,178,305200
+Warm arithmetic,Pybox,179,234100
+Warm arithmetic,Monty,179,516800
+Warm arithmetic,Monty,180,332200
+Warm arithmetic,Pybox,180,321800
+Warm arithmetic,Pybox,181,210700
+Warm arithmetic,Monty,181,344600
+Warm arithmetic,Monty,182,351700
+Warm arithmetic,Pybox,182,195900
+Warm arithmetic,Pybox,183,168800
+Warm arithmetic,Monty,183,280200
+Warm arithmetic,Monty,184,381300
+Warm arithmetic,Pybox,184,402300
+Warm arithmetic,Pybox,185,198200
+Warm arithmetic,Monty,185,300100
+Warm arithmetic,Monty,186,291600
+Warm arithmetic,Pybox,186,277400
+Warm arithmetic,Pybox,187,221900
+Warm arithmetic,Monty,187,284700
+Warm arithmetic,Monty,188,275600
+Warm arithmetic,Pybox,188,189600
+Warm arithmetic,Pybox,189,169400
+Warm arithmetic,Monty,189,259800
+Warm arithmetic,Monty,190,320600
+Warm arithmetic,Pybox,190,238300
+Warm arithmetic,Pybox,191,187500
+Warm arithmetic,Monty,191,285500
+Warm arithmetic,Monty,192,293000
+Warm arithmetic,Pybox,192,223000
+Warm arithmetic,Pybox,193,209800
+Warm arithmetic,Monty,193,272400
+Warm arithmetic,Monty,194,238800
+Warm arithmetic,Pybox,194,217400
+Warm arithmetic,Pybox,195,182400
+Warm arithmetic,Monty,195,242900
+Warm arithmetic,Monty,196,260200
+Warm arithmetic,Pybox,196,215900
+Warm arithmetic,Pybox,197,216700
+Warm arithmetic,Monty,197,394600
+Warm arithmetic,Monty,198,334500
+Warm arithmetic,Pybox,198,195100
+Warm arithmetic,Pybox,199,183700
+Warm arithmetic,Monty,199,393700
+List comprehension,Monty,0,451100
+List comprehension,Pybox,0,825500
+List comprehension,Pybox,1,747600
+List comprehension,Monty,1,326400
+List comprehension,Monty,2,275000
+List comprehension,Pybox,2,525100
+List comprehension,Pybox,3,512700
+List comprehension,Monty,3,406900
+List comprehension,Monty,4,284000
+List comprehension,Pybox,4,512600
+List comprehension,Pybox,5,362300
+List comprehension,Monty,5,440800
+List comprehension,Monty,6,507000
+List comprehension,Pybox,6,544500
+List comprehension,Pybox,7,365600
+List comprehension,Monty,7,388600
+List comprehension,Monty,8,498300
+List comprehension,Pybox,8,632200
+List comprehension,Pybox,9,423500
+List comprehension,Monty,9,467700
+List comprehension,Monty,10,381100
+List comprehension,Pybox,10,394700
+List comprehension,Pybox,11,379000
+List comprehension,Monty,11,338900
+List comprehension,Monty,12,335100
+List comprehension,Pybox,12,391600
+List comprehension,Pybox,13,372800
+List comprehension,Monty,13,309400
+List comprehension,Monty,14,339500
+List comprehension,Pybox,14,426300
+List comprehension,Pybox,15,382800
+List comprehension,Monty,15,376000
+List comprehension,Monty,16,358000
+List comprehension,Pybox,16,408000
+List comprehension,Pybox,17,356400
+List comprehension,Monty,17,337200
+List comprehension,Monty,18,385100
+List comprehension,Pybox,18,418400
+List comprehension,Pybox,19,387200
+List comprehension,Monty,19,370700
+List comprehension,Monty,20,567500
+List comprehension,Pybox,20,925100
+List comprehension,Pybox,21,438300
+List comprehension,Monty,21,373800
+List comprehension,Monty,22,282800
+List comprehension,Pybox,22,412800
+List comprehension,Pybox,23,306900
+List comprehension,Monty,23,445600
+List comprehension,Monty,24,578100
+List comprehension,Pybox,24,619000
+List comprehension,Pybox,25,621200
+List comprehension,Monty,25,670800
+List comprehension,Monty,26,409500
+List comprehension,Pybox,26,670100
+List comprehension,Pybox,27,590100
+List comprehension,Monty,27,338400
+List comprehension,Monty,28,425700
+List comprehension,Pybox,28,492600
+List comprehension,Pybox,29,430400
+List comprehension,Monty,29,363700
+List comprehension,Monty,30,488900
+List comprehension,Pybox,30,522900
+List comprehension,Pybox,31,384200
+List comprehension,Monty,31,345300
+List comprehension,Monty,32,294800
+List comprehension,Pybox,32,385300
+List comprehension,Pybox,33,337700
+List comprehension,Monty,33,363700
+List comprehension,Monty,34,365200
+List comprehension,Pybox,34,403500
+List comprehension,Pybox,35,356100
+List comprehension,Monty,35,540300
+List comprehension,Monty,36,372100
+List comprehension,Pybox,36,374200
+List comprehension,Pybox,37,479000
+List comprehension,Monty,37,348700
+List comprehension,Monty,38,586800
+List comprehension,Pybox,38,807500
+List comprehension,Pybox,39,458900
+List comprehension,Monty,39,650300
+List comprehension,Monty,40,346200
+List comprehension,Pybox,40,531200
+List comprehension,Pybox,41,409100
+List comprehension,Monty,41,511200
+List comprehension,Monty,42,383100
+List comprehension,Pybox,42,592600
+List comprehension,Pybox,43,655900
+List comprehension,Monty,43,594200
+List comprehension,Monty,44,365900
+List comprehension,Pybox,44,519600
+List comprehension,Pybox,45,417500
+List comprehension,Monty,45,586000
+List comprehension,Monty,46,427800
+List comprehension,Pybox,46,730600
+List comprehension,Pybox,47,362700
+List comprehension,Monty,47,354900
+List comprehension,Monty,48,584200
+List comprehension,Pybox,48,392200
+List comprehension,Pybox,49,423900
+List comprehension,Monty,49,384000
+List comprehension,Monty,50,359200
+List comprehension,Pybox,50,380200
+List comprehension,Pybox,51,363600
+List comprehension,Monty,51,332400
+List comprehension,Monty,52,298500
+List comprehension,Pybox,52,379200
+List comprehension,Pybox,53,322100
+List comprehension,Monty,53,291000
+List comprehension,Monty,54,331400
+List comprehension,Pybox,54,400400
+List comprehension,Pybox,55,450000
+List comprehension,Monty,55,746400
+List comprehension,Monty,56,367200
+List comprehension,Pybox,56,714800
+List comprehension,Pybox,57,390700
+List comprehension,Monty,57,479300
+List comprehension,Monty,58,335500
+List comprehension,Pybox,58,510000
+List comprehension,Pybox,59,386300
+List comprehension,Monty,59,458400
+List comprehension,Monty,60,331900
+List comprehension,Pybox,60,481600
+List comprehension,Pybox,61,381000
+List comprehension,Monty,61,569400
+List comprehension,Monty,62,364500
+List comprehension,Pybox,62,546200
+List comprehension,Pybox,63,466200
+List comprehension,Monty,63,375000
+List comprehension,Monty,64,470600
+List comprehension,Pybox,64,516300
+List comprehension,Pybox,65,756000
+List comprehension,Monty,65,413700
+List comprehension,Monty,66,505600
+List comprehension,Pybox,66,387100
+List comprehension,Pybox,67,447700
+List comprehension,Monty,67,321500
+List comprehension,Monty,68,326100
+List comprehension,Pybox,68,364800
+List comprehension,Pybox,69,359200
+List comprehension,Monty,69,352800
+List comprehension,Monty,70,374200
+List comprehension,Pybox,70,375900
+List comprehension,Pybox,71,384700
+List comprehension,Monty,71,381100
+List comprehension,Monty,72,344900
+List comprehension,Pybox,72,365800
+List comprehension,Pybox,73,359400
+List comprehension,Monty,73,309400
+List comprehension,Monty,74,416200
+List comprehension,Pybox,74,457300
+List comprehension,Pybox,75,305900
+List comprehension,Monty,75,352300
+List comprehension,Monty,76,292900
+List comprehension,Pybox,76,522400
+List comprehension,Pybox,77,470300
+List comprehension,Monty,77,640400
+List comprehension,Monty,78,376100
+List comprehension,Pybox,78,413600
+List comprehension,Pybox,79,331600
+List comprehension,Monty,79,390100
+List comprehension,Monty,80,319700
+List comprehension,Pybox,80,371400
+List comprehension,Pybox,81,320200
+List comprehension,Monty,81,349800
+List comprehension,Monty,82,580500
+List comprehension,Pybox,82,546700
+List comprehension,Pybox,83,360900
+List comprehension,Monty,83,420500
+List comprehension,Monty,84,396400
+List comprehension,Pybox,84,819800
+List comprehension,Pybox,85,388700
+List comprehension,Monty,85,390200
+List comprehension,Monty,86,396900
+List comprehension,Pybox,86,360700
+List comprehension,Pybox,87,364900
+List comprehension,Monty,87,349000
+List comprehension,Monty,88,322800
+List comprehension,Pybox,88,389300
+List comprehension,Pybox,89,359300
+List comprehension,Monty,89,300600
+List comprehension,Monty,90,337300
+List comprehension,Pybox,90,368300
+List comprehension,Pybox,91,335900
+List comprehension,Monty,91,297000
+List comprehension,Monty,92,308000
+List comprehension,Pybox,92,354800
+List comprehension,Pybox,93,328700
+List comprehension,Monty,93,286900
+List comprehension,Monty,94,310700
+List comprehension,Pybox,94,356900
+List comprehension,Pybox,95,406600
+List comprehension,Monty,95,597900
+List comprehension,Monty,96,444700
+List comprehension,Pybox,96,654900
+List comprehension,Pybox,97,339400
+List comprehension,Monty,97,379100
+List comprehension,Monty,98,330700
+List comprehension,Pybox,98,371300
+List comprehension,Pybox,99,318300
+List comprehension,Monty,99,354300
+"Loop, 1,000 steps",Monty,0,298500
+"Loop, 1,000 steps",Pybox,0,1412500
+"Loop, 1,000 steps",Pybox,1,1244500
+"Loop, 1,000 steps",Monty,1,1007300
+"Loop, 1,000 steps",Monty,2,521300
+"Loop, 1,000 steps",Pybox,2,1313800
+"Loop, 1,000 steps",Pybox,3,1314000
+"Loop, 1,000 steps",Monty,3,644600
+"Loop, 1,000 steps",Monty,4,460400
+"Loop, 1,000 steps",Pybox,4,1245800
+"Loop, 1,000 steps",Pybox,5,1022500
+"Loop, 1,000 steps",Monty,5,507200
+"Loop, 1,000 steps",Monty,6,553100
+"Loop, 1,000 steps",Pybox,6,1267200
+"Loop, 1,000 steps",Pybox,7,1131000
+"Loop, 1,000 steps",Monty,7,481300
+"Loop, 1,000 steps",Monty,8,485100
+"Loop, 1,000 steps",Pybox,8,1098600
+"Loop, 1,000 steps",Pybox,9,1059100
+"Loop, 1,000 steps",Monty,9,357700
+"Loop, 1,000 steps",Monty,10,301800
+"Loop, 1,000 steps",Pybox,10,1045900
+"Loop, 1,000 steps",Pybox,11,1199100
+"Loop, 1,000 steps",Monty,11,431000
+"Loop, 1,000 steps",Monty,12,360700
+"Loop, 1,000 steps",Pybox,12,1083600
+"Loop, 1,000 steps",Pybox,13,1096600
+"Loop, 1,000 steps",Monty,13,387600
+"Loop, 1,000 steps",Monty,14,354600
+"Loop, 1,000 steps",Pybox,14,1341500
+"Loop, 1,000 steps",Pybox,15,1074400
+"Loop, 1,000 steps",Monty,15,441100
+"Loop, 1,000 steps",Monty,16,323700
+"Loop, 1,000 steps",Pybox,16,1143900
+"Loop, 1,000 steps",Pybox,17,1096700
+"Loop, 1,000 steps",Monty,17,377300
+"Loop, 1,000 steps",Monty,18,508700
+"Loop, 1,000 steps",Pybox,18,1109600
+"Loop, 1,000 steps",Pybox,19,1070500
+"Loop, 1,000 steps",Monty,19,383300
+"Loop, 1,000 steps",Monty,20,312400
+"Loop, 1,000 steps",Pybox,20,1231200
+"Loop, 1,000 steps",Pybox,21,1461600
+"Loop, 1,000 steps",Monty,21,391000
+"Loop, 1,000 steps",Monty,22,509100
+"Loop, 1,000 steps",Pybox,22,1105000
+"Loop, 1,000 steps",Pybox,23,1116000
+"Loop, 1,000 steps",Monty,23,518400
+"Loop, 1,000 steps",Monty,24,690500
+"Loop, 1,000 steps",Pybox,24,1488900
+"Loop, 1,000 steps",Pybox,25,1242300
+"Loop, 1,000 steps",Monty,25,490400
+"Loop, 1,000 steps",Monty,26,420400
+"Loop, 1,000 steps",Pybox,26,1259100
+"Loop, 1,000 steps",Pybox,27,1070700
+"Loop, 1,000 steps",Monty,27,371000
+"Loop, 1,000 steps",Monty,28,397300
+"Loop, 1,000 steps",Pybox,28,1051100
+"Loop, 1,000 steps",Pybox,29,1042900
+"Loop, 1,000 steps",Monty,29,342500
+"Loop, 1,000 steps",Monty,30,407400
+"Loop, 1,000 steps",Pybox,30,1072200
+"Loop, 1,000 steps",Pybox,31,1102100
+"Loop, 1,000 steps",Monty,31,498900
+"Loop, 1,000 steps",Monty,32,345300
+"Loop, 1,000 steps",Pybox,32,1166200
+"Loop, 1,000 steps",Pybox,33,1447800
+"Loop, 1,000 steps",Monty,33,381900
+"Loop, 1,000 steps",Monty,34,350000
+"Loop, 1,000 steps",Pybox,34,1235300
+"Loop, 1,000 steps",Pybox,35,1248600
+"Loop, 1,000 steps",Monty,35,514400
+"Loop, 1,000 steps",Monty,36,401100
+"Loop, 1,000 steps",Pybox,36,1140000
+"Loop, 1,000 steps",Pybox,37,1156400
+"Loop, 1,000 steps",Monty,37,423200
+"Loop, 1,000 steps",Monty,38,374800
+"Loop, 1,000 steps",Pybox,38,1091500
+"Loop, 1,000 steps",Pybox,39,1060200
+"Loop, 1,000 steps",Monty,39,507500
+"Loop, 1,000 steps",Monty,40,435200
+"Loop, 1,000 steps",Pybox,40,1036700
+"Loop, 1,000 steps",Pybox,41,1196600
+"Loop, 1,000 steps",Monty,41,503700
+"Loop, 1,000 steps",Monty,42,678900
+"Loop, 1,000 steps",Pybox,42,1416400
+"Loop, 1,000 steps",Pybox,43,1128900
+"Loop, 1,000 steps",Monty,43,635500
+"Loop, 1,000 steps",Monty,44,621600
+"Loop, 1,000 steps",Pybox,44,2155300
+"Loop, 1,000 steps",Pybox,45,1274900
+"Loop, 1,000 steps",Monty,45,560000
+"Loop, 1,000 steps",Monty,46,475900
+"Loop, 1,000 steps",Pybox,46,1156100
+"Loop, 1,000 steps",Pybox,47,1024900
+"Loop, 1,000 steps",Monty,47,423500
+"Loop, 1,000 steps",Monty,48,390300
+"Loop, 1,000 steps",Pybox,48,1024300
+"Loop, 1,000 steps",Pybox,49,1011700
+"Loop, 1,000 steps",Monty,49,356600
+"Loop, 1,000 steps",Monty,50,408000
+"Loop, 1,000 steps",Pybox,50,1159200
+"Loop, 1,000 steps",Pybox,51,1061500
+"Loop, 1,000 steps",Monty,51,730200
+"Loop, 1,000 steps",Monty,52,476600
+"Loop, 1,000 steps",Pybox,52,1449400
+"Loop, 1,000 steps",Pybox,53,1199400
+"Loop, 1,000 steps",Monty,53,693200
+"Loop, 1,000 steps",Monty,54,396900
+"Loop, 1,000 steps",Pybox,54,1368800
+"Loop, 1,000 steps",Pybox,55,1320900
+"Loop, 1,000 steps",Monty,55,724900
+"Loop, 1,000 steps",Monty,56,689200
+"Loop, 1,000 steps",Pybox,56,1338400
+"Loop, 1,000 steps",Pybox,57,1015800
+"Loop, 1,000 steps",Monty,57,387500
+"Loop, 1,000 steps",Monty,58,360100
+"Loop, 1,000 steps",Pybox,58,1139200
+"Loop, 1,000 steps",Pybox,59,1097500
+"Loop, 1,000 steps",Monty,59,357100
+"Loop, 1,000 steps",Monty,60,458900
+"Loop, 1,000 steps",Pybox,60,1185700
+"Loop, 1,000 steps",Pybox,61,1370900
+"Loop, 1,000 steps",Monty,61,505200
+"Loop, 1,000 steps",Monty,62,365000
+"Loop, 1,000 steps",Pybox,62,1247600
+"Loop, 1,000 steps",Pybox,63,1170900
+"Loop, 1,000 steps",Monty,63,505900
+"Loop, 1,000 steps",Monty,64,618300
+"Loop, 1,000 steps",Pybox,64,1286100
+"Loop, 1,000 steps",Pybox,65,1066300
+"Loop, 1,000 steps",Monty,65,515600
+"Loop, 1,000 steps",Monty,66,567200
+"Loop, 1,000 steps",Pybox,66,1277800
+"Loop, 1,000 steps",Pybox,67,1056700
+"Loop, 1,000 steps",Monty,67,420700
+"Loop, 1,000 steps",Monty,68,442400
+"Loop, 1,000 steps",Pybox,68,1100000
+"Loop, 1,000 steps",Pybox,69,1024400
+"Loop, 1,000 steps",Monty,69,383600
+"Loop, 1,000 steps",Monty,70,399800
+"Loop, 1,000 steps",Pybox,70,1069300
+"Loop, 1,000 steps",Pybox,71,1025800
+"Loop, 1,000 steps",Monty,71,379100
+"Loop, 1,000 steps",Monty,72,467900
+"Loop, 1,000 steps",Pybox,72,1351200
+"Loop, 1,000 steps",Pybox,73,1015300
+"Loop, 1,000 steps",Monty,73,509400
+"Loop, 1,000 steps",Monty,74,359400
+"Loop, 1,000 steps",Pybox,74,1358300
+"Loop, 1,000 steps",Pybox,75,1309900
+"Loop, 1,000 steps",Monty,75,450100
+"Loop, 1,000 steps",Monty,76,604400
+"Loop, 1,000 steps",Pybox,76,1325200
+"Loop, 1,000 steps",Pybox,77,1237900
+"Loop, 1,000 steps",Monty,77,362400
+"Loop, 1,000 steps",Monty,78,507800
+"Loop, 1,000 steps",Pybox,78,1054300
+"Loop, 1,000 steps",Pybox,79,1096200
+"Loop, 1,000 steps",Monty,79,356400
+"Loop, 1,000 steps",Monty,80,305100
+"Loop, 1,000 steps",Pybox,80,1032600
+"Loop, 1,000 steps",Pybox,81,1108600
+"Loop, 1,000 steps",Monty,81,586700
+"Loop, 1,000 steps",Monty,82,492000
+"Loop, 1,000 steps",Pybox,82,1374000
+"Loop, 1,000 steps",Pybox,83,1035200
+"Loop, 1,000 steps",Monty,83,426800
+"Loop, 1,000 steps",Monty,84,494200
+"Loop, 1,000 steps",Pybox,84,1164200
+"Loop, 1,000 steps",Pybox,85,1243100
+"Loop, 1,000 steps",Monty,85,483300
+"Loop, 1,000 steps",Monty,86,534400
+"Loop, 1,000 steps",Pybox,86,1228300
+"Loop, 1,000 steps",Pybox,87,1069500
+"Loop, 1,000 steps",Monty,87,392700
+"Loop, 1,000 steps",Monty,88,379500
+"Loop, 1,000 steps",Pybox,88,1088600
+"Loop, 1,000 steps",Pybox,89,1053600
+"Loop, 1,000 steps",Monty,89,341400
+"Loop, 1,000 steps",Monty,90,348700
+"Loop, 1,000 steps",Pybox,90,1026500
+"Loop, 1,000 steps",Pybox,91,1059000
+"Loop, 1,000 steps",Monty,91,429200
+"Loop, 1,000 steps",Monty,92,563100
+"Loop, 1,000 steps",Pybox,92,1229200
+"Loop, 1,000 steps",Pybox,93,1132000
+"Loop, 1,000 steps",Monty,93,464300
+"Loop, 1,000 steps",Monty,94,416200
+"Loop, 1,000 steps",Pybox,94,1034500
+"Loop, 1,000 steps",Pybox,95,1195500
+"Loop, 1,000 steps",Monty,95,502700
+"Loop, 1,000 steps",Monty,96,379700
+"Loop, 1,000 steps",Pybox,96,1356900
+"Loop, 1,000 steps",Pybox,97,1228400
+"Loop, 1,000 steps",Monty,97,354900
+"Loop, 1,000 steps",Monty,98,499700
+"Loop, 1,000 steps",Pybox,98,1053400
+"Loop, 1,000 steps",Pybox,99,1080000
+"Loop, 1,000 steps",Monty,99,367800

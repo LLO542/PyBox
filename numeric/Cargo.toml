@@ -1,0 +1,11 @@
+[package]
+name="numeric"
+version="0.1.0"
+edition="2024"
+[lib]
+crate-type=["cdylib"]
+[dependencies]
+ast={package="rustpython-ruff_python_ast",version="=0.16.5"}
+parser={package="rustpython-ruff_python_parser",version="=0.16.5"}
+[profile.release]
+strip=true

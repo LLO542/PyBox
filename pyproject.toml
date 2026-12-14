@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pybox-local-wasm"
+version = "0.4.0"
+requires-python = ">=3.11"
+dependencies = ["wasmtime==51.0.0"]
+
+[project.optional-dependencies]
+bench = ["pydantic-monty==1.7.0","pillow>=11","psutil>=7"]
+
+[tool.setuptools]
+packages = ["pybox"]
+
+[tool.setuptools.package-data]
+pybox = ["guest.wasm", "numeric.wasm", "layout.json"]

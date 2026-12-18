@@ -1,16 +1,18 @@
-# PyBox 0.4.0
+# PyBox 0.5.0
 
 PyBox runs Python code in stateful WebAssembly sessions. Each session keeps its own variables between calls and can invoke host functions you explicitly register.
 
+## Native execution
+
+The PyO3 extension in native/src/lib.rs owns Wasmtime engines, stores, guest calls, memory limits, output capture, host call quotas, timeouts and pooling. Each evaluation releases the Python GIL for WebAssembly execution. Registered Python tools reacquire it. The Python facade provides the session API, capacity checks, JSON conversion and async helpers. The runtime wheel no longer needs Python Wasmtime bindings.
+
 ## Performance
 
-Median execution time ranged from **0.128 ms for math** to **0.338 ms for record processing** across ten workloads in warm sessions.
+With four workers, PyBox 0.5.0 sustained **37,467 requests per second** over 60 seconds with **0.217 ms p95 latency**. Each worker reused a session and rotated through record processing, text operations, functions and sorting. Each request checked the output and exit status.
 
-![PyBox median latency across ten workloads, from 0.128 to 0.338 milliseconds per call](performance.svg)
+![PyBox startup time and throughput by worker count](performance.svg)
 
-With four workers, PyBox handled **4,474 requests per second** with **1.30 ms p95 latency** during a 12-second run mixing record processing, text, functions and sorting. Each worker reused one session.
-
-These local measurements used Windows 11 ARM64 with x64 Python 3.13.4. Warm timings exclude startup. With local preparation, the median time from launching a new process to the first function result was **351 ms** over five launches.
+These local results used Windows 11 ARM64 with x64 CPython 3.13.4. Startup measurements used prepared source checkouts. The four programs fit in the compiled code cache. Unique scripts, callbacks and fresh sessions can have different costs.
 
 ## Execution paths
 
@@ -34,10 +36,10 @@ Without local preparation, the first full build initializes the VM and compiler,
 
 ## Use
 
-The guest is included. Install with Python 3.11+ and a supported Wasmtime wheel.
+For Windows x64 with CPython 3.11+, install the release wheel from outside the source checkout. It includes the native runtime and both WebAssembly guests. For other platforms, see [Build the native wheel](#build-the-native-wheel).
 
 ~~~powershell
-python -m pip install .
+python -m pip install https://github.com/LLO542/PyBox/releases/download/v0.5.0/pybox_local_wasm-0.5.0-cp311-abi3-win_amd64.whl
 ~~~
 
 ~~~python
@@ -55,19 +57,33 @@ Use async with box.create_async_session() as s and await s.eval(code) for asynch
 
 ## Startup and idle memory
 
-Both WebAssembly modules load on demand. The normal wheel contains portable WebAssembly. For repeat launches on a trusted local installation, run the following once from the directory where the package is imported. A source checkout shadows an installed wheel. Prepare the actual installation you intend to use.
+Both WebAssembly modules load on demand. The platform wheel contains the Rust extension and portable WebAssembly guests. For repeat launches on a trusted local installation, run the following once from the directory where the package is imported. A source checkout shadows an installed wheel. Prepare the actual installation you intend to use.
 
 ~~~powershell
 python -m pybox.prepare
 ~~~
 
-Preparation creates native Wasmtime code and a clean RustPython memory template under pybox/_local. Treat these files like executables. Use only a private, trusted package directory. Never accept these files from callers, share them between machines or publish them. Stop active workers before preparing. Rebuild after changes to the module, Wasmtime, CPU or interpreter. Prepared artifacts are excluded from the wheel and Git. A portable deployment can run without preparation. The template does not include application inputs.
+Preparation creates native Wasmtime code and a clean RustPython memory template under pybox/_native_cache. Treat these files like executables. Use only a private, trusted package directory. Never accept these files from callers, share them between machines or publish them. Stop active workers before preparing. Rebuild after changes to the module, Wasmtime, CPU or interpreter. Prepared artifacts are excluded from the wheel and Git. A portable deployment can run without preparation. The template does not include application inputs.
 
 Call box.trim() after a traffic burst to close all idle stores. It returns the count released and leaves active sessions, the compiled modules and clean template in place. Subsequent calls may need new stores. Use with-statements for deterministic session release.
 
 ## Limits
 
 Default 16 sessions per sandbox, 128 MiB guest linear memory per store (a session can use two stores plus retained pool memory), 2 MiB combined captured output per evaluation, 16 calls per evaluation and 5 s approximate execution timeout. Stream data beyond the limit is discarded. The timeout is approximate. Promotion to RustPython can spend tens of milliseconds initializing before a deadline is checked again. It cannot interrupt blocking host tools. Tools run with host privileges. Register only trusted bounded functions. No preopened host directories or inherited environment. The interpreter and supported libraries differ from CPython. This runs in process and has not been audited for hostile workloads. Use separate OS isolation for untrusted code.
+
+## Build the native wheel
+
+Maturin builds the extension for Python 3.11+ using the stable CPython ABI. On this Windows ARM64 host the Python executable is x64. The following PowerShell commands target the matching architecture with the installed Visual Studio cross tools. Other systems can use a matching native Rust and Python pair.
+
+~~~powershell
+rustup target add --toolchain 1.99.0 x86_64-pc-windows-msvc
+python -m pip install maturin
+$env:RUSTUP_TOOLCHAIN = "1.99.0"
+$env:PYO3_CROSS_LIB_DIR = python -c "import sys, pathlib; print(pathlib.Path(sys.base_prefix) / 'libs')"
+maturin build --release --locked --target x86_64-pc-windows-msvc --out dist
+~~~
+
+For in-tree Windows development copy the compiled _native.dll into pybox/_native.pyd after building. To use an installed wheel from the repository root use python -I so the source directory cannot mask the installation. Prepare each installation separately with python -I -m pybox.prepare.
 
 ## Rebuild the guest
 

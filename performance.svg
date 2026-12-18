@@ -1,59 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 510" width="820" height="510" role="img" aria-labelledby="title">
-<title id="title">PyBox 0.4.0 median execution time in warm sessions</title>
-<rect width="820" height="510" rx="18" fill="#101c30"/>
-<g font-family="Verdana, sans-serif" fill="#f1f6ff">
-<text x="34" y="43" font-size="18" font-weight="bold" fill="#54e2cc">PyBox 0.4.0</text>
-<text x="34" y="83" font-size="29" font-weight="bold">Warm session latency</text>
-<text x="785" y="82" text-anchor="end" font-size="16" fill="#b8c9e3">Median per call (ms)</text>
-<g transform="translate(34 123)" font-size="17">
-<text y="6">Math</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="166.27" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.128</text></g>
-<g transform="translate(34 157)" font-size="17">
-<text y="6">Functions</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="182.26" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.140</text></g>
-<g transform="translate(34 191)" font-size="17">
-<text y="6">Dates</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="183.04" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.141</text></g>
-<g transform="translate(34 225)" font-size="17">
-<text y="6">Regex</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="184.79" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.142</text></g>
-<g transform="translate(34 259)" font-size="17">
-<text y="6">Exceptions</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="188.69" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.145</text></g>
-<g transform="translate(34 293)" font-size="17">
-<text y="6">Text</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="207.41" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.160</text></g>
-<g transform="translate(34 327)" font-size="17">
-<text y="6">JSON</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="256.03" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.197</text></g>
-<g transform="translate(34 361)" font-size="17">
-<text y="6">Classes</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="295.04" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.227</text></g>
-<g transform="translate(34 395)" font-size="17">
-<text y="6">Sorting</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="315.31" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.243</text></g>
-<g transform="translate(34 429)" font-size="17">
-<text y="6">Records</text>
-<rect x="132" y="-7" width="520" height="14" rx="7" fill="#253853"/>
-<rect x="132" y="-7" width="439.92" height="14" rx="7" fill="#54e2cc"/>
-<text x="751" y="6" text-anchor="end">0.338</text></g>
-<text x="34" y="483" font-size="15" fill="#b8c9e3">60 calls per workload after 3 warmups  /  Windows 11  /  Python 3.13.4</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 940" width="1200" height="940" role="img" aria-labelledby="title"><title id="title">PyBox 0.5 native host benchmark</title><rect width="1200" height="940" fill="#f5f8fb"/>
+<text x="52" y="67" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700" fill="#142d43">PyBox 0.5   /   Native Rust host</text>
+<text x="52" y="113" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#576b7e">Windows 11 ARM64   •   x64 CPython 3.13.4   •   Wasmtime 51   •   PyO3 0.27</text>
+<text x="52" y="181" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#142d43">Fresh process to first checked result</text>
+<text x="52" y="214" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#576b7e">Median of 10 launches per version. Both installations were prepared locally.</text>
+<text x="52" y="272" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">PyBox 0.4</text>
+<rect x="240" y="254" width="657.17" height="22" rx="5" fill="#576b7e"/>
+<text x="1120" y="272" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">355.2 ms</text>
+<text x="52" y="320" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">PyBox 0.5</text>
+<rect x="240" y="302" width="262.04" height="22" rx="5" fill="#355ac7"/>
+<text x="1120" y="320" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">141.6 ms</text>
+<path d="M610 237 V338" stroke="#007562" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="618" y="240" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#007562">200 ms</text>
+<text x="52" y="405" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#142d43">Checked requests per second</text>
+<text x="52" y="439" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#576b7e">One session per worker rotating records, text, functions and sorting. Warmup excluded.</text>
+<text x="955" y="494" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#576b7e">Req/s</text>
+<text x="1120" y="494" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#576b7e">p95 latency</text>
+<text x="52" y="544" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#142d43">0.4  /  4 workers</text>
+<rect x="240" y="526" width="46.14" height="22" rx="5" fill="#576b7e"/>
+<text x="955" y="544" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">4,731</text>
+<text x="1120" y="544" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">1.254 ms</text>
+<text x="52" y="604" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#142d43">0.5  /  1 worker</text>
+<rect x="240" y="586" width="105.21" height="22" rx="5" fill="#355ac7"/>
+<text x="955" y="604" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">10,788</text>
+<text x="1120" y="604" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">0.184 ms</text>
+<text x="52" y="664" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#142d43">0.5  /  4 workers</text>
+<rect x="240" y="646" width="365.41" height="22" rx="5" fill="#355ac7"/>
+<text x="955" y="664" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">37,467</text>
+<text x="1120" y="664" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">0.217 ms</text>
+<text x="52" y="724" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#142d43">0.5  /  8 workers</text>
+<rect x="240" y="706" width="605.00" height="22" rx="5" fill="#355ac7"/>
+<text x="955" y="724" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">62,035</text>
+<text x="1120" y="724" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">0.263 ms</text>
+<text x="52" y="784" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="400" fill="#142d43">0.5  /  16 workers</text>
+<rect x="240" y="766" width="546.52" height="22" rx="5" fill="#355ac7"/>
+<text x="955" y="784" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#142d43">56,038</text>
+<text x="1120" y="784" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#142d43">0.842 ms</text>
+<path d="M337.5260960300432 489 V804" stroke="#007562" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="345.5260960300432" y="492" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#007562">10,000 req/s</text>
+<text x="52" y="860" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#576b7e">Run lengths in chart order were 12, 15, 60, 60 and 30 seconds. Each call verified stdout and exit status.</text>
+<text x="52" y="897" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#576b7e">Cold timings include interpreter launch, imports, sandbox setup and the first function call. One-time preparation is separate.</text>
+</svg>

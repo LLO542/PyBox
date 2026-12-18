@@ -1,15 +1,17 @@
 [build-system]
-requires = ["setuptools>=69"]
-build-backend = "setuptools.build_meta"
+requires = ["maturin>=1.9,<2"]
+build-backend = "maturin"
 
 [project]
 name = "pybox-local-wasm"
-version = "0.4.0"
+version = "0.5.0"
 requires-python = ">=3.11"
-dependencies = ["wasmtime==51.0.0"]
+dependencies = []
 
-[tool.setuptools]
-packages = ["pybox"]
-
-[tool.setuptools.package-data]
-pybox = ["guest.wasm", "numeric.wasm", "layout.json"]
+[tool.maturin]
+manifest-path = "native/Cargo.toml"
+python-source = "."
+module-name = "pybox._native"
+bindings = "pyo3"
+exclude = ["pybox/_local/**", "pybox/_native_cache/**", "pybox/__pycache__/**"]
+include = ["pybox/*.wasm", "pybox/layout.json"]

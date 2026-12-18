@@ -1,0 +1,17 @@
+[package]
+name="pybox-native"
+version="0.5.0"
+edition="2024"
+[lib]
+name="_native"
+crate-type=["cdylib"]
+[dependencies]
+pyo3={version="0.27",features=["extension-module","abi3-py311"]}
+wasmtime={version="=51.0.0",default-features=false,features=["runtime","cranelift","parallel-compilation","std","anyhow"]}
+wasmtime-wasi={version="=51.0.0",default-features=false,features=["p1"]}
+anyhow="1"
+sha2="0.10"
+serde_json="1"
+[profile.release]
+opt-level=2
+strip=true

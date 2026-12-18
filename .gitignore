@@ -9,3 +9,6 @@ dist/
 guest/guest.map
 node_modules/
 pybox/_local/
+pybox/_native_cache/
+pybox/*.pyd
+pybox/*.so
